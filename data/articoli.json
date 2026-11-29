@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "articles": [
+    {
+      "id": "orion blue: guida per principianti a crafting, pesca e prime ore",
+      "title": "Orion Blue: guida per principianti a crafting, pesca e prime ore",
+      "category": "Guide",
+      "date": "2026-11-29",
+      "url": "articoli/orion-blue-guida-per-principianti-a-crafting-pesca-e-prime-ore.html",
+      "image": "/immagini/articoli/orion-blue-guida-per-principianti-a-crafting-pesca-e-prime-ore.webp",
+      "imageAlt": "Orion Blue: guida per principianti a crafting, pesca e prime ore",
+      "description": "Scopri come iniziare al meglio su Orion Blue: guida pratica alle prime ore di gioco, meccaniche di crafting, trucchi per la pesca e risorse da raccogliere."
+    },
     {
       "id": "black friday gaming 2026: mega guida alle offerte su giochi pc, ps5, xbox e switch",
       "title": "Black Friday Gaming 2026: Mega Guida alle Offerte su Giochi PC, PS5, Xbox e Switch",
