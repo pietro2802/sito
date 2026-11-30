@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "articles": [
+    {
+      "id": "bot su clash royale: come l'ia scala la classifica e come batterla",
+      "title": "Bot su Clash Royale: come l'IA scala la classifica e come batterla",
+      "category": "Mobile",
+      "date": "2026-11-30",
+      "url": "articoli/bot-su-clash-royale-come-l-ia-scala-la-classifica-e-come-batterla.html",
+      "image": "/immagini/articoli/bot-su-clash-royale-come-l-ia-scala-la-classifica-e-come-batterla.webp",
+      "imageAlt": "Bot su Clash Royale: come l'IA scala la classifica e come batterla",
+      "description": "I bot su Clash Royale non sono più semplici avversari per principianti: ecco come riconoscerli nelle leghe alte e quali strategie usare per batterli."
+    },
     {
       "id": "bubbles, scoperto un nuovo segreto dopo 40 anni: ecco come vederlo",
       "title": "Bubbles, scoperto un nuovo segreto dopo 40 anni: ecco come vederlo",
